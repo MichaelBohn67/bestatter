@@ -12,6 +12,15 @@ use Illuminate\View\View;
 class ProfileController extends Controller
 {
     /**
+     * add a users profile
+     */
+    public function add(Request $request): View
+    {
+        return view('profile.add', [
+            'user' => $request->user(),
+        ]);
+    }
+    /**
      * Display the user's profile form.
      */
     public function edit(Request $request): View
